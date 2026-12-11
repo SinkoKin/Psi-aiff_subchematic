@@ -1,0 +1,124 @@
+.footer {
+  position: relative;
+  overflow: hidden;
+  background: var(--void);
+  border-top: 1px solid rgba(231, 229, 222, 0.13);
+  padding-top: clamp(24px, 3vw, 38px);
+}
+
+.footer__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid rgba(231, 229, 222, 0.1);
+}
+
+.footer__top-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 7px;
+  color: var(--chalk);
+  letter-spacing: 0.16em;
+}
+
+.footer__top-icon {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border: 1px solid rgba(231, 229, 222, 0.28);
+  color: var(--acid);
+  font-size: 11px;
+  transition:
+    background-color 0.25s linear,
+    color 0.25s linear;
+}
+
+.footer__top-btn:hover .footer__top-icon {
+  background: var(--acid);
+  color: var(--void);
+}
+
+.footer__nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: clamp(12px, 2vw, 24px);
+}
+
+.footer__nav a {
+  font-size: 7px;
+  color: var(--steel);
+  letter-spacing: 0.14em;
+  transition: color 0.25s linear;
+}
+
+.footer__nav a:hover,
+.footer__nav a:focus-visible {
+  color: var(--acid);
+}
+
+.footer__insta {
+  font-size: 7px;
+  color: var(--chalk);
+  letter-spacing: 0.13em;
+}
+
+.footer__insta:hover {
+  color: var(--acid);
+}
+
+.footer__mark {
+  margin-top: clamp(28px, 4vw, 52px);
+  margin-bottom: -0.06em;
+  font-size: clamp(62px, 17.4vw, 270px);
+  line-height: 0.72;
+  letter-spacing: -0.065em;
+  text-align: center;
+  white-space: nowrap;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(231, 229, 222, 0.26);
+  user-select: none;
+}
+
+.footer__bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  padding-block: 14px;
+  border-top: 1px solid rgba(231, 229, 222, 0.1);
+  font-size: 6.5px;
+  color: var(--concrete);
+  letter-spacing: 0.09em;
+}
+
+@media (max-width: 900px) {
+  .footer__nav {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer__top {
+    gap: 14px;
+  }
+
+  .footer__insta {
+    font-size: 6.5px;
+  }
+
+  .footer__bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+    font-size: 6px;
+  }
+
+  .footer__mark {
+    font-size: 19vw;
+  }
+}

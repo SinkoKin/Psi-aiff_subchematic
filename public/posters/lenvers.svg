@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1600" viewBox="0 0 1200 1600">
+  <defs>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#E7E5DE" opacity="0.05"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D8575E" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#D8575E" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="1600" fill="#090909"/>
+  <rect width="1200" height="1600" fill="url(#scan)"/>
+
+  <g font-family="'Courier New', monospace" fill="#E7E5DE" font-size="15" letter-spacing="4">
+    <text x="60" y="70">L’ENVERS / LVR CULTURE WEEK</text>
+    <text x="930" y="70">PLATE / 002</text>
+    <text x="60" y="1560">29 RUE IBN AICHA, MARRAKECH — OPEN MON–SAT</text>
+    <text x="1000" y="1560">2026</text>
+  </g>
+  <path d="M60 96H1140" stroke="#E7E5DE" stroke-opacity="0.22"/>
+
+  <g stroke="url(#fade)" stroke-width="7" fill="none" stroke-linecap="square">
+    <path d="M600 210 V1140"/>
+    <path d="M330 330 V720 C330 900 450 1010 600 1010 C750 1010 870 900 870 720 V330"/>
+  </g>
+  <g stroke="#D8575E" stroke-width="1" opacity="0.3" fill="none">
+    <circle cx="600" cy="690" r="330"/>
+    <circle cx="600" cy="690" r="420"/>
+    <circle cx="600" cy="690" r="510"/>
+  </g>
+
+  <g font-family="'Arial Black', sans-serif" font-weight="900" fill="#E7E5DE">
+    <text x="52" y="1240" font-size="160" letter-spacing="-8">PSI.AIFF</text>
+  </g>
+  <g font-family="'Courier New', monospace" font-size="22" letter-spacing="5" fill="#D8575E">
+    <text x="58" y="1290">08 OCTOBER 2026</text>
+  </g>
+  <g font-family="'Courier New', monospace" font-size="15" letter-spacing="3" fill="#A2A2A2">
+    <text x="58" y="1340">DEEP DUB / MICROHOUSE / RO-MINIMAL</text>
+    <text x="58" y="1368">90S MINIMAL → EARLY TECH HOUSE → TECHNO</text>
+    <text x="58" y="1424" fill="#E7E5DE">LINEUP WEEK: FRAUSTARP 07.10 — PSI.AIFF 08.10</text>
+    <text x="58" y="1452" fill="#E7E5DE">ANSEIC 09.10 — ODDITY MUSIC 10.10</text>
+  </g>
+
+  <g stroke="#D8575E" stroke-width="2" fill="none">
+    <path d="M36 36h40M36 36v40"/>
+    <path d="M1164 36h-40M1164 36v40"/>
+    <path d="M36 1564h40M36 1564v-40"/>
+    <path d="M1164 1564h-40M1164 1564v-40"/>
+  </g>
+  <g font-family="'Courier New', monospace" font-size="11" fill="#777" letter-spacing="2">
+    <text x="60" y="1510">SITE ARCHIVE PLATE — BUILT FROM THE VENUE’S PUBLIC LINEUP. NOT AN OFFICIAL POSTER.</text>
+  </g>
+</svg>

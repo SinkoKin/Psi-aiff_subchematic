@@ -1,0 +1,40 @@
+:root {
+  --void: #050506;
+  --void-deep: #020203;
+  --basalt: #0d0c0e;
+  --concrete: #77777d;
+  --chalk: #e9e7e4;
+  --silver: #c9cbd0;
+  --silver-bright: #f2f2f3;
+  --steel: #a0a1a6;
+  --blood: #6a0b10;
+  --blood-deep: #380508;
+  --blood-bright: #a51b23;
+  --acid: #d8575e;
+  --line: rgba(233, 231, 228, 0.13);
+  --line-strong: rgba(233, 231, 228, 0.24);
+  --chrome: linear-gradient(
+    180deg,
+    #ffffff 0%,
+    #dddfe2 24%,
+    #a2a4aa 44%,
+    #777980 52%,
+    #dfe0e3 60%,
+    #a8aab0 78%,
+    #6c6e74 100%
+  );
+  --glow: 0 0 42px rgba(106, 11, 16, 0.55);
+
+  --font-display: 'Archivo Black', 'Arial Black', 'Helvetica Neue', sans-serif;
+  --font-body: 'Space Grotesk Variable', 'Space Grotesk', 'Helvetica Neue', sans-serif;
+  --font-mono: 'IBM Plex Mono', 'Courier New', monospace;
+
+  --rail: 88px;
+  --gutter: clamp(18px, 4vw, 64px);
+  --nav-h: 70px;
+  --max: 1600px;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.76, 0, 0.24, 1);
+  --dur: 0.85s;
+}

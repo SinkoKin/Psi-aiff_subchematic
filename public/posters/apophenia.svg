@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1600" viewBox="0 0 1200 1600">
+  <rect width="1200" height="1600" fill="#090909"/>
+  <g stroke="#D8575E" fill="none" stroke-width="1">
+    <circle cx="600" cy="520" r="110" opacity="0.9"/>
+    <circle cx="600" cy="520" r="180" opacity="0.65"/>
+    <circle cx="600" cy="520" r="250" opacity="0.45"/>
+    <circle cx="600" cy="520" r="320" opacity="0.3"/>
+    <circle cx="600" cy="520" r="390" opacity="0.18"/>
+    <circle cx="600" cy="520" r="460" opacity="0.1"/>
+  </g>
+  <path d="M600 60V980" stroke="#E7E5DE" stroke-opacity="0.18"/>
+  <path d="M60 520H1140" stroke="#E7E5DE" stroke-opacity="0.18"/>
+
+  <g font-family="'Courier New', monospace" fill="#E7E5DE" font-size="15" letter-spacing="4">
+    <text x="60" y="70">TRANSMISSION / 01</text>
+    <text x="930" y="70">1:53:24</text>
+    <text x="60" y="1560">SUBSCHEMATIC COLLECTIVE — PSI.AIFF</text>
+    <text x="960" y="1560">2026</text>
+  </g>
+  <path d="M60 96H1140" stroke="#E7E5DE" stroke-opacity="0.22"/>
+
+  <g font-family="'Arial Black', sans-serif" font-weight="900" fill="#E7E5DE">
+    <text x="48" y="800" font-size="150" letter-spacing="-8">APOPHENIA</text>
+    <text x="48" y="910" font-size="64" letter-spacing="-2" fill="#D8575E">MIND’S FALSE</text>
+    <text x="48" y="970" font-size="64" letter-spacing="-2" fill="#D8575E">CONSTELLATION</text>
+  </g>
+
+  <g transform="translate(60 1090)">
+    <path d="M0 80 L20 80 L28 42 L38 118 L48 12 L58 96 L68 62 L78 104 L88 34 L98 76 L108 20 L118 110 L128 48 L138 88 L148 30 L158 100 L168 56 L178 70 L188 38 L198 92 L208 24 L218 106 L228 50 L238 84 L248 34 L258 96 L268 60 L278 72 L288 44 L298 100 L308 28 L318 90 L328 58 L338 78 L348 40 L358 108 L368 54 L378 86 L388 32 L398 98 L408 64 L418 74 L428 36 L438 102 L448 46 L458 82 L468 26 L478 94 L488 68 L498 56 L508 112 L518 40 L528 88 L538 30 L548 104 L558 52 L568 80 L578 34 L588 96 L598 62 L608 72 L618 42 L628 110 L638 28 L648 90 L658 58 L668 84 L678 36 L688 100 L698 48 L708 76 L718 30 L728 96 L738 64 L748 82 L758 44 L768 106 L778 26 L788 92 L798 56 L808 70 L818 38 L828 104 L838 50 L848 86 L858 32 L868 98 L878 60 L888 78 L898 40 L908 108 L918 54 L928 84 L938 30 L948 100 L958 46 L968 72 L978 34 L988 94 L998 62 L1008 80 L1018 42 L1028 110 L1038 24 L1048 88 L1058 56 L1068 76 L1078 32 L1088 96 L1098 50" fill="none" stroke="#D8575E" stroke-width="2"/>
+  </g>
+
+  <g font-family="'Courier New', monospace" font-size="17" letter-spacing="3" fill="#A2A2A2">
+    <text x="60" y="1260">DUB TECHNO / MECHANICAL TRANCE / BROKEN TEXTURE</text>
+    <text x="60" y="1290">TWENTY-NINE TRACKS LOGGED — HEADPHONES REQUIRED</text>
+    <text x="60" y="1350" fill="#E7E5DE">“THIS ISN’T A SET, IT’S A POSSESSION.”</text>
+  </g>
+
+  <g stroke="#D8575E" stroke-width="2" fill="none">
+    <path d="M36 36h40M36 36v40"/>
+    <path d="M1164 36h-40M1164 36v40"/>
+    <path d="M36 1564h40M36 1564v-40"/>
+    <path d="M1164 1564h-40M1164 1564v-40"/>
+  </g>
+</svg>
